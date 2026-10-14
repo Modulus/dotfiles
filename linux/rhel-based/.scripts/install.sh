@@ -136,4 +136,6 @@ sudo dnf -y install lpf-spotify-client
 
 
 # Install equalizer
-sudo dnf install -y easyeffects
+sudo dnf install -y easyeffects 
+
+sudo dnf install -y guitarix
