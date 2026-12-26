@@ -139,3 +139,9 @@ sudo dnf -y install lpf-spotify-client
 sudo dnf install -y easyeffects 
 
 sudo dnf install -y guitarix
+
+
+# Security measures
+sudo dnf install -y usbguard
+#sudo usbguard generate-policy > /etc/usbguard/rules.conf
+#sudo systemctl enable --now usbguard
